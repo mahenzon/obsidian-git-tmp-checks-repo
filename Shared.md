@@ -6,4 +6,4 @@ Second section
 
 Third section
 
-Last line
+Conflicting peer change
